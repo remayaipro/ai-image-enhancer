@@ -1,0 +1,9 @@
+name = "ai-image-enhancer"
+main = "app.js"
+compatibility_date = "2024-01-01"
+account_id = "ba4047b60c7a96d74233b69c46831a61"
+
+workers_dev = true
+
+[ai]
+binding = "AI"
